@@ -5,6 +5,12 @@
  * Ages: 4+
  * Platforms: iPhone - Android - Windows - Mac - Kindle
  * Price: €3.23
+* lightbot hour of code
+ * https://lightbot.com/hour-of-code-2015.html
+ * Level: Basic
+ * Ages: 8+
+ * Platforms: iPhone - Android
+ * Price: Free
 
 ## Coding Kits
 * Cubetto
