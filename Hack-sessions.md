@@ -1,0 +1,1 @@
+Various hack sessions, slides, coding examples, material etc for children and teenagers.
