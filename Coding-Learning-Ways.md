@@ -28,6 +28,11 @@
  * Level: Basic
  * Ages: 5+
  * Price: $299
+* Project Bloks (WIP)
+ * https://projectbloks.withgoogle.com/
+ * Level: Basic
+ * Ages: 5+
+ * Price: wip
 
 ## Coding Tutorials and Courses
 
