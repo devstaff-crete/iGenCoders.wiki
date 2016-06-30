@@ -34,6 +34,13 @@
  * Ages: 5+
  * Price: wip
 
+## Coding Conferences
+* JCrete4Kids
+ * http://jcrete4kids.eu
+ * Level: Basic
+ * Ages: 8-16
+ * Price: free
+
 ## Coding Tutorials and Courses
 
 ## Coding Contests and Hackathons
