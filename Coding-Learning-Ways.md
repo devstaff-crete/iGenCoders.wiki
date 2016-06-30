@@ -33,6 +33,11 @@
  * Level: Basic
  * Ages: 5+
  * Price: wip
+* littleBits Arduino Coding Kit
+ * https://eu.littlebits.cc/kits/arduino-coding-kit
+ * Level: Basic
+ * Ages: 14+
+ * Price: 89€
 
 ## Coding Conferences
 * JCrete4Kids
