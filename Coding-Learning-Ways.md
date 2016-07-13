@@ -43,6 +43,11 @@
  * Level: Basic
  * Ages: 14+
  * Price: 89€
+* Sphero SPRK+
+ * http://store.sphero.com/products/sprk-plus
+ * Level: Basic
+ * Ages: ?
+ * Price: $130
 
 ## Coding Conferences
 * JCrete4Kids
