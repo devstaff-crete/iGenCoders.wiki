@@ -37,7 +37,7 @@
  * https://eu.littlebits.cc/kits/base-kit
  * Level: Basic
  * Ages: 8+
- * Price: 110€
+ * Price: 99€ (http://www.plaisio.gr/paixnidia/stem/stem-all/Littlebits-Base-Kit-650-0119.htm)
 * littleBits Arduino Coding Kit
  * https://eu.littlebits.cc/kits/arduino-coding-kit
  * Level: Basic
@@ -48,6 +48,11 @@
  * Level: Basic
  * Ages: ?
  * Price: $130
+* Osmo
+ * https://www.playosmo.com/en/coding/
+ * Level: Basic
+ * Ages: 5-12
+ * Price: 59€ (Coding Set)
 
 ## Coding Conferences
 * JCrete4Kids
