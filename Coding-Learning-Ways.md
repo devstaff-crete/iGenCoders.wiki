@@ -53,6 +53,11 @@
  * Level: Basic
  * Ages: 5-12
  * Price: 59€ (Coding Set)
+* Ozobot
+ * http://ozobot.com/ (https://techcrunch.com/2017/02/15/ozobot-raises-3-million-for-toys-that-teach-kids-coding-basics-off-screen/)
+ * Level: Basic
+ * Ages: 5+
+ * Price: $59 (Ozobot 2.0 Bit Starter Pack)
 
 ## Coding Conferences
 * JCrete4Kids
