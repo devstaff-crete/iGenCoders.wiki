@@ -15,9 +15,15 @@
 ## Coding Kits
 ### Cubetto
  * https://www.kickstarter.com/projects/primotoys/cubetto-hands-on-coding-for-girls-and-boys-aged-3
+ * https://www.primotoys.com/
  * Level: Basic
  * Ages: 3-8
- * Price: ?
+ * Price: $219
+### Bee-Bot
+ * https://www.bee-bot.us/bee-bot/bee-bot.html
+ * Level: Basic
+ * Ages: 3+
+ * Price: 115€ (Bee-Bot + Mat)
 ### root
  * http://www.rootrobot.io/
  * Level: Basic
